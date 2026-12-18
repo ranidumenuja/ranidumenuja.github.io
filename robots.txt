@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://ranidumenuja.github.io/sitemap.xml
+Sitemap: ranidumenuja.vercel.app/sitemap.xml
